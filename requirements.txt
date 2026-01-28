@@ -1,0 +1,5 @@
+numpy
+gradio 
+pillow
+scikit-image
+
